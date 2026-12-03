@@ -1,0 +1,104 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ID Card Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>ID Card Generator</h1>
+
+    <div class="container">
+
+        <!-- FORM -->
+        <div class="form-box">
+            <h2>Enter Student Details</h2>
+
+            <label>Full Name</label>
+            <input type="text" id="name" placeholder="Your name">
+
+            <label>Father's Name</label>
+            <input type="text" id="father" placeholder="Father's name">
+
+            <label>College / Organization</label>
+            <input type="text" id="college" placeholder="Your college name">
+
+            <label>Course</label>
+            <input type="text" id="course" placeholder="Course">
+
+            <label>Roll Number / ID</label>
+            <input type="text" id="roll" placeholder="Your roll number">
+
+            <label>Phone</label>
+            <input type="tel" id="phone" placeholder="Phone number">
+
+            <label>Upload Photo</label>
+            <input type="file" id="photo" accept="image/*">
+
+            <div class="buttons">
+                <button onclick="generateCard()">Generate ID Card</button>
+                <button onclick="printCard()">Print Card</button>
+            </div>
+        </div>
+
+        <!-- PREVIEW -->
+        <div class="preview-box">
+
+            <h2>Preview</h2>
+
+            <div class="id-card" id="idCard">
+
+                <div class="card-header">
+                    <h2 id="pCollege">Your College Name</h2>
+                    <p>STUDENT IDENTITY CARD</p>
+                </div>
+
+                <div class="card-body">
+
+                    <img id="pPhoto"
+                         src="https://via.placeholder.com/110"
+                         alt="Student Photo">
+
+                    <div class="details">
+                        <p><strong>Name:</strong>
+                        <span id="pName">Student Name</span></p>
+
+                        <p><strong>Father's Name:</strong>
+                        <span id="pFather">Father Name</span></p>
+
+                        <p><strong>Course:</strong>
+                        <span id="pCourse">B.Tech CSE</span></p>
+
+                        <p><strong>ID:</strong>
+                        <span id="pRoll">000000</span></p>
+
+                        <p><strong>Phone:</strong>
+                        <span id="pPhone">0000000000</span></p>
+                    </div>
+
+                </div>
+
+                <div class="card-footer">
+                    <div class="qr">
+                        <div class="qr-pattern">
+                            <span>▦</span>
+                        </div>
+                        <small>Scan to verify</small>
+                    </div>
+
+                    <p>If found, please return to the college office.</p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
